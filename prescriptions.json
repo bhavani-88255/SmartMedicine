@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e45f8034ca1a4684ac1f281a7b2dd5bc",
+    "timestamp": "2026-08-10 13:15:38",
+    "image_url": "/static/uploads/presc_e45f8034ca1a4684ac1f281a7b2dd5bc.png",
+    "ocr_text": "kK Dr. R. Karthik, wees\nReg. No: 12345\nGeneral Physician\n\nName: S. Bhavani Date: 08/05/2025\nAge/Sex: 20 / F\n\n1. Poracetamel 650 mg — 4. tablet\n( After Food -— When required )\n\n2. Cetirizine 10 mg — 1 tablet\n\nC Night - 5 days ) KE\n\nDr. R. Karthik",
+    "medicines": [
+      {
+        "medicine_name": "Paracetamol",
+        "confidence": 82
+      },
+      {
+        "medicine_name": "Cetirizine",
+        "confidence": 100
+      }
+    ],
+    "instructions_text": "",
+    "instructions_audio_url": null
+  }
+]

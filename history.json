@@ -1,0 +1,342 @@
+[
+  {
+    "id": "bbef42cc275a49099ff6c291b54f2bab",
+    "timestamp": "2026-08-10 13:57:08",
+    "image_url": "/static/uploads/bbef42cc275a49099ff6c291b54f2bab.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "Paracetamol\nTablets IP 650 mg\n\nPyremust-650\nTabkts\n\nRG elon Stalon Biotech Pvt, Ltd.",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below. No exact dosage instructions were added for this prescription yet. Please ask a pharmacist to confirm the exact dosage. Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "match",
+    "prescription_note": "Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below.",
+    "matching_prescriptions": [
+      {
+        "id": "e45f8034ca1a4684ac1f281a7b2dd5bc",
+        "image_url": "/static/uploads/presc_e45f8034ca1a4684ac1f281a7b2dd5bc.png",
+        "timestamp": "2026-08-10 13:15:38",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      }
+    ],
+    "spoken_text": "மருந்து அடையாளம் காணப்பட்டது: பாராசிட்டமால். அளவு: 1 டேப்லெட் ஒரு நாளைக்கு இரண்டு முறை. உணவுக்குப் பிறகு எடுத்துக் கொள்ளுங்கள். காய்ச்சலைத் தணிக்கவும், லேசானது முதல் மிதமான வலியை போக்கவும் பயன்படுகிறது. நல்ல செய்தி: உங்கள் சேமித்த மருத்துவரின் மருந்துச் சீட்டில் உள்ள மருந்துடன் பாராசிட்டமால் பொருந்துகிறது. குறிப்பு: இங்கே காட்டப்பட்டுள்ள மருந்தளவு மற்றும் நாட்கள் பொதுவான குறிப்பு மதிப்புகள், உங்கள் சரியான மருந்துச் சீட்டு அல்ல -- ஒவ்வொருவரின் உடலும் வேறுபட்டது, எனவே கீழே உள்ள புகைப்படத்தில் காட்டப்பட்டுள்ள உங்கள் மருந்துச் சீட்டில் உங்கள் மருத்துவர் எழுதியுள்ள சரியான அளவு மற்றும் நாட்களின் எண்ணிக்கையைப் பின்பற்றவும். இந்த மருந்துக்கு இன்னும் சரியான அளவு வழிமுறைகள் சேர்க்கப்படவில்லை. சரியான அளவை உறுதிப்படுத்த ஒரு மருந்தாளரிடம் கேளுங்கள். குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/bbef42cc275a49099ff6c291b54f2bab.mp3"
+  },
+  {
+    "id": "81c03d95e5664fe087f62e78878e026b",
+    "timestamp": "2026-08-10 13:56:24",
+    "image_url": "/static/uploads/81c03d95e5664fe087f62e78878e026b.jpg",
+    "language": "hindi",
+    "risk_flags": [],
+    "ocr_text": "Paracetamol\nTablets IP 650 mg\n\nPyremust-650\nTabkts\n\nRG elon Stalon Biotech Pvt, Ltd.",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below. No exact dosage instructions were added for this prescription yet. Please ask a pharmacist to confirm the exact dosage. Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "match",
+    "prescription_note": "Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below.",
+    "matching_prescriptions": [
+      {
+        "id": "e45f8034ca1a4684ac1f281a7b2dd5bc",
+        "image_url": "/static/uploads/presc_e45f8034ca1a4684ac1f281a7b2dd5bc.png",
+        "timestamp": "2026-08-10 13:15:38",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      }
+    ],
+    "spoken_text": "दवा की पहचान: पैरासिटामोल। खुराक: 1 गोली दिन में दो बार। भोजन के बाद लें. बुखार और हल्के से मध्यम दर्द से राहत के लिए उपयोग किया जाता है। अच्छी खबर: पेरासिटामोल आपके सहेजे गए डॉक्टर के नुस्खे से एक दवा से मेल खाता है। ध्यान दें: यहां दिखाई गई खुराक और दिन सामान्य संदर्भ मान हैं, न कि आपका सटीक नुस्खा - हर व्यक्ति का शरीर अलग होता है, इसलिए कृपया आपके डॉक्टर ने आपके नुस्खे पर लिखी सटीक मात्रा और दिनों की संख्या का पालन करें, जैसा कि नीचे दी गई तस्वीर में दिखाया गया है। इस नुस्खे के लिए अभी तक कोई सटीक खुराक निर्देश नहीं जोड़े गए हैं। कृपया सटीक खुराक की पुष्टि करने के लिए फार्मासिस्ट से पूछें। नोट: यह सामान्य संदर्भ जानकारी है, डॉक्टर का नुस्खा नहीं। कृपया इस दवा को लेने से पहले डॉक्टर से पुष्टि कर लें।",
+    "audio_url": "/static/audio/81c03d95e5664fe087f62e78878e026b.mp3"
+  },
+  {
+    "id": "b31ed0b5f07b495c89bde81f253dff8b",
+    "timestamp": "2026-08-10 13:52:03",
+    "image_url": "/static/uploads/b31ed0b5f07b495c89bde81f253dff8b.jpg",
+    "language": "hindi",
+    "risk_flags": [],
+    "ocr_text": "&\nAceclofenae &\n\nParacetamol Tablets\n7\nem/7,\n\n— é",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below. No exact dosage instructions were added for this prescription yet. Please ask a pharmacist to confirm the exact dosage. Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "match",
+    "prescription_note": "Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below.",
+    "matching_prescriptions": [
+      {
+        "id": "e45f8034ca1a4684ac1f281a7b2dd5bc",
+        "image_url": "/static/uploads/presc_e45f8034ca1a4684ac1f281a7b2dd5bc.png",
+        "timestamp": "2026-08-10 13:15:38",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      },
+      {
+        "id": "7a198b9efee14190b1b4aca19793bd2f",
+        "image_url": "/static/uploads/presc_7a198b9efee14190b1b4aca19793bd2f.png",
+        "timestamp": "2026-08-09 18:58:02",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      }
+    ],
+    "spoken_text": "दवा की पहचान: पैरासिटामोल। खुराक: 1 गोली दिन में दो बार। भोजन के बाद लें. बुखार और हल्के से मध्यम दर्द से राहत के लिए उपयोग किया जाता है। अच्छी खबर: पेरासिटामोल आपके सहेजे गए डॉक्टर के नुस्खे से एक दवा से मेल खाता है। ध्यान दें: यहां दिखाई गई खुराक और दिन सामान्य संदर्भ मान हैं, न कि आपका सटीक नुस्खा - हर व्यक्ति का शरीर अलग होता है, इसलिए कृपया आपके डॉक्टर ने आपके नुस्खे पर लिखी सटीक मात्रा और दिनों की संख्या का पालन करें, जैसा कि नीचे दी गई तस्वीर में दिखाया गया है। इस नुस्खे के लिए अभी तक कोई सटीक खुराक निर्देश नहीं जोड़े गए हैं। कृपया सटीक खुराक की पुष्टि करने के लिए फार्मासिस्ट से पूछें। नोट: यह सामान्य संदर्भ जानकारी है, डॉक्टर का नुस्खा नहीं। कृपया इस दवा को लेने से पहले डॉक्टर से पुष्टि कर लें।",
+    "audio_url": "/static/audio/b31ed0b5f07b495c89bde81f253dff8b.mp3"
+  },
+  {
+    "id": "d5e1c618227e4400bf9547c825842bec",
+    "timestamp": "2026-08-10 13:51:25",
+    "image_url": "/static/uploads/d5e1c618227e4400bf9547c825842bec.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "*Etodolac &\nThiocolchicoside Tablets",
+    "matched_medicine": null,
+    "confidence": 0,
+    "info_text": "Sorry, the medicine could not be identified. Please try a clearer photo.   Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "unidentified",
+    "prescription_note": "",
+    "matching_prescriptions": [],
+    "spoken_text": "மன்னிக்கவும், மருந்தை அடையாளம் காண முடியவில்லை. தெளிவான புகைப்படத்தை முயற்சிக்கவும்.   குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/d5e1c618227e4400bf9547c825842bec.mp3"
+  },
+  {
+    "id": "6ee6ad9eb450441886722d7c9eaecd3a",
+    "timestamp": "2026-08-10 13:18:43",
+    "image_url": "/static/uploads/6ee6ad9eb450441886722d7c9eaecd3a.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "&\nAceclofenae &\n\nParacetamol Tablets\n7\nem/7,\n\n— é",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below. No exact dosage instructions were added for this prescription yet. Please ask a pharmacist to confirm the exact dosage. Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "match",
+    "prescription_note": "Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below.",
+    "matching_prescriptions": [
+      {
+        "id": "e45f8034ca1a4684ac1f281a7b2dd5bc",
+        "image_url": "/static/uploads/presc_e45f8034ca1a4684ac1f281a7b2dd5bc.png",
+        "timestamp": "2026-08-10 13:15:38",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      },
+      {
+        "id": "7a198b9efee14190b1b4aca19793bd2f",
+        "image_url": "/static/uploads/presc_7a198b9efee14190b1b4aca19793bd2f.png",
+        "timestamp": "2026-08-09 18:58:02",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      }
+    ],
+    "spoken_text": "மருந்து அடையாளம் காணப்பட்டது: பாராசிட்டமால். அளவு: 1 டேப்லெட் ஒரு நாளைக்கு இரண்டு முறை. உணவுக்குப் பிறகு எடுத்துக் கொள்ளுங்கள். காய்ச்சலைத் தணிக்கவும், லேசானது முதல் மிதமான வலியை போக்கவும் பயன்படுகிறது. நல்ல செய்தி: உங்கள் சேமித்த மருத்துவரின் மருந்துச் சீட்டில் உள்ள மருந்துடன் பாராசிட்டமால் பொருந்துகிறது. குறிப்பு: இங்கே காட்டப்பட்டுள்ள மருந்தளவு மற்றும் நாட்கள் பொதுவான குறிப்பு மதிப்புகள், உங்கள் சரியான மருந்துச் சீட்டு அல்ல -- ஒவ்வொருவரின் உடலும் வேறுபட்டது, எனவே கீழே உள்ள புகைப்படத்தில் காட்டப்பட்டுள்ள உங்கள் மருந்துச் சீட்டில் உங்கள் மருத்துவர் எழுதியுள்ள சரியான அளவு மற்றும் நாட்களின் எண்ணிக்கையைப் பின்பற்றவும். இந்த மருந்துக்கு இன்னும் சரியான அளவு வழிமுறைகள் சேர்க்கப்படவில்லை. சரியான அளவை உறுதிப்படுத்த ஒரு மருந்தாளரிடம் கேளுங்கள். குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/6ee6ad9eb450441886722d7c9eaecd3a.mp3"
+  },
+  {
+    "id": "1b954b9dfe6342c98e01739cd4243f93",
+    "timestamp": "2026-08-10 13:17:49",
+    "image_url": "/static/uploads/1b954b9dfe6342c98e01739cd4243f93.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "*Etodolac &\nThiocolchicoside Tablets",
+    "matched_medicine": null,
+    "confidence": 0,
+    "info_text": "Sorry, the medicine could not be identified. Please try a clearer photo.   Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "unidentified",
+    "prescription_note": "",
+    "matching_prescriptions": [],
+    "spoken_text": "மன்னிக்கவும், மருந்தை அடையாளம் காண முடியவில்லை. தெளிவான புகைப்படத்தை முயற்சிக்கவும்.   குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/1b954b9dfe6342c98e01739cd4243f93.mp3"
+  },
+  {
+    "id": "3efad1368e34409fb0dfbb5ef88dd8b9",
+    "timestamp": "2026-08-10 13:16:10",
+    "image_url": "/static/uploads/3efad1368e34409fb0dfbb5ef88dd8b9.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "Paracetamol\nTablets IP 650 mg\n\nPyremust-650\nTabkts\n\nRG elon Stalon Biotech Pvt, Ltd.",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below. No exact dosage instructions were added for this prescription yet. Please ask a pharmacist to confirm the exact dosage. Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "match",
+    "prescription_note": "Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below.",
+    "matching_prescriptions": [
+      {
+        "id": "e45f8034ca1a4684ac1f281a7b2dd5bc",
+        "image_url": "/static/uploads/presc_e45f8034ca1a4684ac1f281a7b2dd5bc.png",
+        "timestamp": "2026-08-10 13:15:38",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      },
+      {
+        "id": "7a198b9efee14190b1b4aca19793bd2f",
+        "image_url": "/static/uploads/presc_7a198b9efee14190b1b4aca19793bd2f.png",
+        "timestamp": "2026-08-09 18:58:02",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      }
+    ],
+    "spoken_text": "மருந்து அடையாளம் காணப்பட்டது: பாராசிட்டமால். அளவு: 1 டேப்லெட் ஒரு நாளைக்கு இரண்டு முறை. உணவுக்குப் பிறகு எடுத்துக் கொள்ளுங்கள். காய்ச்சலைத் தணிக்கவும், லேசானது முதல் மிதமான வலியை போக்கவும் பயன்படுகிறது. நல்ல செய்தி: உங்கள் சேமித்த மருத்துவரின் மருந்துச் சீட்டில் உள்ள மருந்துடன் பாராசிட்டமால் பொருந்துகிறது. குறிப்பு: இங்கே காட்டப்பட்டுள்ள மருந்தளவு மற்றும் நாட்கள் பொதுவான குறிப்பு மதிப்புகள், உங்கள் சரியான மருந்துச் சீட்டு அல்ல -- ஒவ்வொருவரின் உடலும் வேறுபட்டது, எனவே கீழே உள்ள புகைப்படத்தில் காட்டப்பட்டுள்ள உங்கள் மருந்துச் சீட்டில் உங்கள் மருத்துவர் எழுதியுள்ள சரியான அளவு மற்றும் நாட்களின் எண்ணிக்கையைப் பின்பற்றவும். இந்த மருந்துக்கு இன்னும் சரியான அளவு வழிமுறைகள் சேர்க்கப்படவில்லை. சரியான அளவை உறுதிப்படுத்த ஒரு மருந்தாளரிடம் கேளுங்கள். குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/3efad1368e34409fb0dfbb5ef88dd8b9.mp3"
+  },
+  {
+    "id": "4ae34e0423a9464a83bbe2fd66676b79",
+    "timestamp": "2026-08-10 13:13:00",
+    "image_url": "/static/uploads/4ae34e0423a9464a83bbe2fd66676b79.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "Paracetamol\nTablets IP 650 mg\n\nPyremust-650\nTabkts\n\nRG elon Stalon Biotech Pvt, Ltd.",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below. No exact dosage instructions were added for this prescription yet. Please ask a pharmacist to confirm the exact dosage. Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "match",
+    "prescription_note": "Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below.",
+    "matching_prescriptions": [
+      {
+        "id": "7a198b9efee14190b1b4aca19793bd2f",
+        "image_url": "/static/uploads/presc_7a198b9efee14190b1b4aca19793bd2f.png",
+        "timestamp": "2026-08-09 18:58:02",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      }
+    ],
+    "spoken_text": "மருந்து அடையாளம் காணப்பட்டது: பாராசிட்டமால். அளவு: 1 டேப்லெட் ஒரு நாளைக்கு இரண்டு முறை. உணவுக்குப் பிறகு எடுத்துக் கொள்ளுங்கள். காய்ச்சலைத் தணிக்கவும், லேசானது முதல் மிதமான வலியை போக்கவும் பயன்படுகிறது. நல்ல செய்தி: உங்கள் சேமித்த மருத்துவரின் மருந்துச் சீட்டில் உள்ள மருந்துடன் பாராசிட்டமால் பொருந்துகிறது. குறிப்பு: இங்கே காட்டப்பட்டுள்ள மருந்தளவு மற்றும் நாட்கள் பொதுவான குறிப்பு மதிப்புகள், உங்கள் சரியான மருந்துச் சீட்டு அல்ல -- ஒவ்வொருவரின் உடலும் வேறுபட்டது, எனவே கீழே உள்ள புகைப்படத்தில் காட்டப்பட்டுள்ள உங்கள் மருந்துச் சீட்டில் உங்கள் மருத்துவர் எழுதியுள்ள சரியான அளவு மற்றும் நாட்களின் எண்ணிக்கையைப் பின்பற்றவும். இந்த மருந்துக்கு இன்னும் சரியான அளவு வழிமுறைகள் சேர்க்கப்படவில்லை. சரியான அளவை உறுதிப்படுத்த ஒரு மருந்தாளரிடம் கேளுங்கள். குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/4ae34e0423a9464a83bbe2fd66676b79.mp3"
+  },
+  {
+    "id": "6827b152d70d4de786578ee9b6ce6932",
+    "timestamp": "2026-08-09 20:14:56",
+    "image_url": "/static/uploads/6827b152d70d4de786578ee9b6ce6932.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "*Etodolac &\nThiocolchicoside Tablets",
+    "matched_medicine": null,
+    "confidence": 0,
+    "info_text": "Sorry, the medicine could not be identified. Please try a clearer photo.   Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "unidentified",
+    "prescription_note": "",
+    "matching_prescriptions": [],
+    "spoken_text": "மன்னிக்கவும், மருந்தை அடையாளம் காண முடியவில்லை. தெளிவான புகைப்படத்தை முயற்சிக்கவும்.   குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/6827b152d70d4de786578ee9b6ce6932.mp3"
+  },
+  {
+    "id": "12b6e939849048358a5593e7ccf8041f",
+    "timestamp": "2026-08-09 19:59:59",
+    "image_url": "/static/uploads/12b6e939849048358a5593e7ccf8041f.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "*Etodolac &\nThiocolchicoside Tablets",
+    "matched_medicine": null,
+    "confidence": 0,
+    "info_text": "Sorry, the medicine could not be identified. Please try a clearer photo.   Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "unidentified",
+    "prescription_note": "",
+    "matching_prescriptions": [],
+    "spoken_text": "மன்னிக்கவும், மருந்தை அடையாளம் காண முடியவில்லை. தெளிவான புகைப்படத்தை முயற்சிக்கவும்.   குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/12b6e939849048358a5593e7ccf8041f.mp3"
+  },
+  {
+    "id": "99f806ece0af4c64ade0bd898bd34c01",
+    "timestamp": "2026-08-09 19:06:12",
+    "image_url": "/static/uploads/99f806ece0af4c64ade0bd898bd34c01.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "&\nAceclofenae &\n\nParacetamol Tablets\n7\nem/7,\n\n— é",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below. No exact dosage instructions were added for this prescription yet. Please ask a pharmacist to confirm the exact dosage. Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "match",
+    "prescription_note": "Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below.",
+    "matching_prescriptions": [
+      {
+        "id": "7a198b9efee14190b1b4aca19793bd2f",
+        "image_url": "/static/uploads/presc_7a198b9efee14190b1b4aca19793bd2f.png",
+        "timestamp": "2026-08-09 18:58:02",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      }
+    ],
+    "spoken_text": "மருந்து அடையாளம் காணப்பட்டது: பாராசிட்டமால். அளவு: 1 டேப்லெட் ஒரு நாளைக்கு இரண்டு முறை. உணவுக்குப் பிறகு எடுத்துக் கொள்ளுங்கள். காய்ச்சலைத் தணிக்கவும், லேசானது முதல் மிதமான வலியை போக்கவும் பயன்படுகிறது. நல்ல செய்தி: உங்கள் சேமித்த மருத்துவரின் மருந்துச் சீட்டில் உள்ள மருந்துடன் பாராசிட்டமால் பொருந்துகிறது. குறிப்பு: இங்கே காட்டப்பட்டுள்ள மருந்தளவு மற்றும் நாட்கள் பொதுவான குறிப்பு மதிப்புகள், உங்கள் சரியான மருந்துச் சீட்டு அல்ல -- ஒவ்வொருவரின் உடலும் வேறுபட்டது, எனவே கீழே உள்ள புகைப்படத்தில் காட்டப்பட்டுள்ள உங்கள் மருந்துச் சீட்டில் உங்கள் மருத்துவர் எழுதியுள்ள சரியான அளவு மற்றும் நாட்களின் எண்ணிக்கையைப் பின்பற்றவும். இந்த மருந்துக்கு இன்னும் சரியான அளவு வழிமுறைகள் சேர்க்கப்படவில்லை. சரியான அளவை உறுதிப்படுத்த ஒரு மருந்தாளரிடம் கேளுங்கள். குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/99f806ece0af4c64ade0bd898bd34c01.mp3"
+  },
+  {
+    "id": "5659fad3416f4dce9b614597a7503f05",
+    "timestamp": "2026-08-09 18:58:45",
+    "image_url": "/static/uploads/5659fad3416f4dce9b614597a7503f05.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "Paracetamol\nTablets IP 650 mg\n\nPyremust-650\nTabkts\n\nRG elon Stalon Biotech Pvt, Ltd.",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below. No exact dosage instructions were added for this prescription yet. Please ask a pharmacist to confirm the exact dosage. Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "match",
+    "prescription_note": "Good news: Paracetamol matches a medicine from your saved doctor's prescription. Note: the dosage and days shown here are general reference values, not your exact prescription -- every person's body is different, so please follow the exact amount and number of days your doctor wrote on your prescription, shown in the photo below.",
+    "matching_prescriptions": [
+      {
+        "id": "7a198b9efee14190b1b4aca19793bd2f",
+        "image_url": "/static/uploads/presc_7a198b9efee14190b1b4aca19793bd2f.png",
+        "timestamp": "2026-08-09 18:58:02",
+        "instructions_text": "",
+        "instructions_audio_url": null
+      }
+    ],
+    "spoken_text": "மருந்து அடையாளம் காணப்பட்டது: பாராசிட்டமால். அளவு: 1 டேப்லெட் ஒரு நாளைக்கு இரண்டு முறை. உணவுக்குப் பிறகு எடுத்துக் கொள்ளுங்கள். காய்ச்சலைத் தணிக்கவும், லேசானது முதல் மிதமான வலியை போக்கவும் பயன்படுகிறது. நல்ல செய்தி: உங்கள் சேமித்த மருத்துவரின் மருந்துச் சீட்டில் உள்ள மருந்துடன் பாராசிட்டமால் பொருந்துகிறது. குறிப்பு: இங்கே காட்டப்பட்டுள்ள மருந்தளவு மற்றும் நாட்கள் பொதுவான குறிப்பு மதிப்புகள், உங்கள் சரியான மருந்துச் சீட்டு அல்ல -- ஒவ்வொருவரின் உடலும் வேறுபட்டது, எனவே கீழே உள்ள புகைப்படத்தில் காட்டப்பட்டுள்ள உங்கள் மருந்துச் சீட்டில் உங்கள் மருத்துவர் எழுதியுள்ள சரியான அளவு மற்றும் நாட்களின் எண்ணிக்கையைப் பின்பற்றவும். இந்த மருந்துக்கு இன்னும் சரியான அளவு வழிமுறைகள் சேர்க்கப்படவில்லை. சரியான அளவை உறுதிப்படுத்த ஒரு மருந்தாளரிடம் கேளுங்கள். குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/5659fad3416f4dce9b614597a7503f05.mp3"
+  },
+  {
+    "id": "d8fbb43a6ac64c149fe10e8e74072c7d",
+    "timestamp": "2026-08-09 17:51:18",
+    "image_url": "/static/uploads/d8fbb43a6ac64c149fe10e8e74072c7d.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "&\nAceclofenae &\n\nParacetamol Tablets\n7\nem/7,\n\n— é",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. You haven't saved any doctor prescriptions yet. Upload one on the Prescriptions page so this app can confirm your medicines against what your doctor actually prescribed.  Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "no_prescriptions",
+    "prescription_note": "You haven't saved any doctor prescriptions yet. Upload one on the Prescriptions page so this app can confirm your medicines against what your doctor actually prescribed.",
+    "matching_prescriptions": [],
+    "spoken_text": "மருந்து அடையாளம் காணப்பட்டது: பாராசிட்டமால். அளவு: 1 டேப்லெட் ஒரு நாளைக்கு இரண்டு முறை. உணவுக்குப் பிறகு எடுத்துக் கொள்ளுங்கள். காய்ச்சலைத் தணிக்கவும், லேசானது முதல் மிதமான வலியை போக்கவும் பயன்படுகிறது. நீங்கள் இதுவரை மருத்துவரின் பரிந்துரைகள் எதையும் சேமிக்கவில்லை. மருந்துச் சீட்டுகள் பக்கத்தில் ஒன்றைப் பதிவேற்றவும், இதன் மூலம் உங்கள் மருத்துவர் பரிந்துரைத்த மருந்துகளுக்கு எதிராக இந்த ஆப்ஸ் உங்கள் மருந்துகளை உறுதிசெய்யும்.  குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/d8fbb43a6ac64c149fe10e8e74072c7d.mp3"
+  },
+  {
+    "id": "84180ddba34f43e5a382fe3c6438d237",
+    "timestamp": "2026-08-09 16:12:12",
+    "image_url": "/static/uploads/84180ddba34f43e5a382fe3c6438d237.jpg",
+    "language": "tamil",
+    "risk_flags": [],
+    "ocr_text": "&\nAceclofenae &\n\nParacetamol Tablets\n7\nem/7,\n\n— é",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. You haven't saved any doctor prescriptions yet. Upload one on the Prescriptions page so this app can confirm your medicines against what your doctor actually prescribed.  Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "no_prescriptions",
+    "prescription_note": "You haven't saved any doctor prescriptions yet. Upload one on the Prescriptions page so this app can confirm your medicines against what your doctor actually prescribed.",
+    "matching_prescriptions": [],
+    "spoken_text": "மருந்து அடையாளம் காணப்பட்டது: பாராசிட்டமால். அளவு: 1 டேப்லெட் ஒரு நாளைக்கு இரண்டு முறை. உணவுக்குப் பிறகு எடுத்துக் கொள்ளுங்கள். காய்ச்சலைத் தணிக்கவும், லேசானது முதல் மிதமான வலியை போக்கவும் பயன்படுகிறது. நீங்கள் இதுவரை மருத்துவரின் பரிந்துரைகள் எதையும் சேமிக்கவில்லை. மருந்துச் சீட்டுகள் பக்கத்தில் ஒன்றைப் பதிவேற்றவும், இதன் மூலம் உங்கள் மருத்துவர் பரிந்துரைத்த மருந்துகளுக்கு எதிராக இந்த ஆப்ஸ் உங்கள் மருந்துகளை உறுதிசெய்யும்.  குறிப்பு: இது பொதுவான குறிப்புத் தகவல், மருத்துவரின் மருந்துச் சீட்டு அல்ல. இந்த மருந்தை உட்கொள்ளும் முன் மருத்துவரிடம் உறுதி செய்து கொள்ளவும்.",
+    "audio_url": "/static/audio/84180ddba34f43e5a382fe3c6438d237.mp3"
+  },
+  {
+    "id": "1e22504c563a469ca7ffc448e0c37e5c",
+    "timestamp": "2026-08-09 15:55:15",
+    "image_url": "/static/uploads/1e22504c563a469ca7ffc448e0c37e5c.jpg",
+    "language": "kannada",
+    "risk_flags": [],
+    "ocr_text": "Paracetamol\nTablets IP 650 mg\n\nPyremust-650\nTabkts\n\nRG elon Stalon Biotech Pvt, Ltd.",
+    "matched_medicine": "Paracetamol",
+    "confidence": 100.0,
+    "info_text": "Medicine identified: Paracetamol. Dosage: 1 tablet twice a day. Take after food. Used to relieve fever and mild to moderate pain. You haven't saved any doctor prescriptions yet. Upload one on the Prescriptions page so this app can confirm your medicines against what your doctor actually prescribed.  Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "caution_text": "Note: This is general reference information, not a doctor's prescription. Please confirm with a doctor before taking this medicine.",
+    "prescription_status": "no_prescriptions",
+    "prescription_note": "You haven't saved any doctor prescriptions yet. Upload one on the Prescriptions page so this app can confirm your medicines against what your doctor actually prescribed.",
+    "matching_prescriptions": [],
+    "spoken_text": "ಔಷಧವನ್ನು ಗುರುತಿಸಲಾಗಿದೆ: ಪ್ಯಾರೆಸಿಟಮಾಲ್. ಡೋಸೇಜ್: 1 ಟ್ಯಾಬ್ಲೆಟ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ. ಆಹಾರದ ನಂತರ ತೆಗೆದುಕೊಳ್ಳಿ. ಜ್ವರ ಮತ್ತು ಸೌಮ್ಯದಿಂದ ಮಧ್ಯಮ ನೋವನ್ನು ನಿವಾರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ. ನೀವು ಇನ್ನೂ ಯಾವುದೇ ವೈದ್ಯರ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್‌ಗಳನ್ನು ಉಳಿಸಿಲ್ಲ. ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್‌ಗಳ ಪುಟದಲ್ಲಿ ಒಂದನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಇದರಿಂದ ನಿಮ್ಮ ವೈದ್ಯರು ನಿಜವಾಗಿ ಸೂಚಿಸಿದ ಔಷಧಿಗಳ ವಿರುದ್ಧ ಈ ಅಪ್ಲಿಕೇಶನ್ ನಿಮ್ಮ ಔಷಧಿಗಳನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ.  ಗಮನಿಸಿ: ಇದು ಸಾಮಾನ್ಯ ಉಲ್ಲೇಖ ಮಾಹಿತಿಯಾಗಿದೆ, ವೈದ್ಯರ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಅಲ್ಲ. ಈ ಔಷಧಿಯನ್ನು ತೆಗೆದುಕೊಳ್ಳುವ ಮೊದಲು ದಯವಿಟ್ಟು ವೈದ್ಯರೊಂದಿಗೆ ದೃಢೀಕರಿಸಿ.",
+    "audio_url": "/static/audio/1e22504c563a469ca7ffc448e0c37e5c.mp3"
+  }
+]
